@@ -1,0 +1,8 @@
+# Maksymalny zasieg celowania wedka (w blokach)
+range: 45.0
+# Promien, w ktorym gracze otrzymaja obrazenia
+player-radius: 4.0
+# Docelowe zdrowie po trafieniu: 4 HP = 2 serca
+health-after-hit: 4.0
+# Ogień 3x3 nad podlozem w miejscu trafienia
+fire-enabled: true
