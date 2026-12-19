@@ -1,0 +1,15 @@
+name: BeknunBoomRod
+version: 1.3.0
+main: pl.beknun.boomrod.Main
+api-version: '1.21'
+author: Beknun
+description: Jednorazowa wedka wywolujaca natychmiastowy efekt wybuchu w punkcie celowania.
+commands:
+  boomrod:
+    description: Daje specjalna wedke Boom Rod.
+    usage: /boomrod
+    permission: boomrod.give
+permissions:
+  boomrod.give:
+    description: Pozwala otrzymac Boom Rod.
+    default: op
